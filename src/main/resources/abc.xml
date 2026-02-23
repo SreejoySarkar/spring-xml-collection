@@ -45,7 +45,7 @@
         <property name="emails">
             <set>
                 <value>a@gmail.com</value>
-                <value>a@gmail.com</value>
+                <value>b@gmail.com</value>
             </set>
         </property>
 
