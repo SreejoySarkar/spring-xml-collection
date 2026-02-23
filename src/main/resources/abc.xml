@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+    <bean id="pr" class="com.example.Project">
+        <property name="projno" value="123"/>
+        <property name="projtech" value="SPRING-BOOT"/>
+
+    </bean>
+
+
+
+
+<bean id="r1" class="com.example.Employee">
+    <constructor-arg name="empno" value="20"/>
+    <constructor-arg name="ename" value="aru"/>
+    <constructor-arg name="project" ref="pr"/>
+
+
+</bean>
+
+    <bean id="m1" class="com.example.Manager">
+        <property name="mno" value="99"/>
+        <property name="mname" value="Arpan"/>
+        <property name="skills">
+            <list>
+                <value>JAVA</value>
+                <value>AI</value>
+                <value>ML</value>
+                <value>SQL</value>
+            </list>
+        </property>
+
+        <property name="salaryDetails">
+            <map>
+                <entry key="basicsalary" value="10000"/>
+                <entry key="allowance" value="2000"/>
+                <entry key="deduction" value="200"/>
+            </map>
+        </property>
+
+        <property name="emails">
+            <set>
+                <value>a@gmail.com</value>
+                <value>a@gmail.com</value>
+            </set>
+        </property>
+
+    </bean>
+
+
+
+</beans>
